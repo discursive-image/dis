@@ -3,6 +3,6 @@ module github.com/discursive-image/dis
 go 1.16
 
 require (
-	github.com/gorilla/websocket v1.4.1
+	github.com/gorilla/websocket v1.5.3
 	github.com/hypebeast/go-osc v0.0.0-20200115085105-85fee7fed692
 )
